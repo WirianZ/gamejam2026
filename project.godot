@@ -10,11 +10,7 @@ config_version=5
 
 [application]
 
-<<<<<<< HEAD
 config/name="Gamejam2026"
-=======
-config/name="New Game Project"
->>>>>>> 91331d2 (chore: move godot project files to root)
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
